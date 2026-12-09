@@ -10,7 +10,9 @@
 
 ## Descripción del Proyecto / Project Overview
 
-**Idiolect-G2P** es una plataforma de lingüística computacional, humanidades digitales y ciencias forenses que resuelve el problema de la **Desambiguación Fonológica Inversa**. A diferencia de los transductores G2P convencionales que asumen una única norma estándar canónica, Idiolect-G2P evalúa las restricciones de rima y fonotaxis en textos literarios, poéticos y periciales para inferir bayesianamente el idiolecto y la variante dialectal del autor ($\hat{D}$) junto con su vector continuo de isoglosas ($\hat{\boldsymbol{\theta}}$), transcribiendo el texto al Alfabeto Fonético Internacional (AFI) y sintetizando el audio acústico formántico correspondiente.
+Idiolect-G2P converts Spanish text to IPA and infers the author's dialect from rhyme and phonotactic constraints, instead of assuming one standard norm.
+It is aimed at computational linguistics and forensic use cases, and exposes the analysis through FastAPI.
+See the README for setup, examples and how to run the tests.
 
 ---
 
